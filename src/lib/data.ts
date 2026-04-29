@@ -15,7 +15,7 @@ export const fallacies: Fallacy[] = [
     id: "ad-hominem",
     name: "Ad Hominem",
     shortName: "AH",
-    color: "bg-brutal-pink",
+    color: "bg-brand-blue",
     description:
       "Attacking the person making the argument rather than the argument itself. Instead of addressing the claim, you go after the character, motive, or other personal traits of the person.",
     example:
@@ -30,7 +30,7 @@ export const fallacies: Fallacy[] = [
     id: "straw-man",
     name: "Straw Man",
     shortName: "SM",
-    color: "bg-brutal-yellow",
+    color: "bg-brand-maroon",
     description:
       "Misrepresenting someone's argument to make it easier to attack. You construct a weaker, distorted version of their position and then demolish that instead.",
     example:
@@ -45,7 +45,7 @@ export const fallacies: Fallacy[] = [
     id: "slippery-slope",
     name: "Slippery Slope",
     shortName: "SS",
-    color: "bg-brutal-orange",
+    color: "bg-brand-blue-light",
     description:
       "Arguing that a relatively small first step will inevitably lead to a chain of related events culminating in a significant (usually negative) effect, without providing evidence for the chain.",
     example:
@@ -60,7 +60,7 @@ export const fallacies: Fallacy[] = [
     id: "false-dilemma",
     name: "False Dilemma",
     shortName: "FD",
-    color: "bg-brutal-blue",
+    color: "bg-brand-yellow",
     description:
       "Presenting only two options or sides when more exist, forcing a choice between extremes and ignoring the full range of possibilities.",
     example:
@@ -75,7 +75,7 @@ export const fallacies: Fallacy[] = [
     id: "circular-reasoning",
     name: "Circular Reasoning",
     shortName: "CR",
-    color: "bg-brutal-purple",
+    color: "bg-brand-maroon-light",
     description:
       "When the conclusion of an argument is assumed in one of the premises, essentially saying the same thing twice and pretending you've proven something.",
     example:
@@ -90,7 +90,7 @@ export const fallacies: Fallacy[] = [
     id: "appeal-to-authority",
     name: "Appeal to Authority",
     shortName: "AA",
-    color: "bg-brutal-green",
+    color: "bg-brand-gray",
     description:
       "Using the opinion or position of an authority figure as evidence in an argument, especially when that authority is not a relevant expert on the topic.",
     example:
@@ -105,7 +105,7 @@ export const fallacies: Fallacy[] = [
     id: "red-herring",
     name: "Red Herring",
     shortName: "RH",
-    color: "bg-brutal-red",
+    color: "bg-brand-maroon",
     description:
       "Introducing irrelevant information or a tangential topic to divert attention away from the original issue being discussed.",
     example:
@@ -120,7 +120,7 @@ export const fallacies: Fallacy[] = [
     id: "post-hoc",
     name: "Post Hoc Ergo Propter Hoc",
     shortName: "PH",
-    color: "bg-brutal-cyan",
+    color: "bg-brand-blue-light",
     description:
       "Assuming that because one event followed another, the first event must have caused the second. Also known as 'after this, therefore because of this.'",
     example:
@@ -135,7 +135,7 @@ export const fallacies: Fallacy[] = [
     id: "bandwagon",
     name: "Bandwagon",
     shortName: "BW",
-    color: "bg-brutal-orange",
+    color: "bg-brand-yellow",
     description:
       "Arguing that a claim must be true or a behavior must be good simply because many people believe it or do it. Also known as appeal to popularity.",
     example:
@@ -150,7 +150,7 @@ export const fallacies: Fallacy[] = [
     id: "false-cause",
     name: "False Cause",
     shortName: "FC",
-    color: "bg-brutal-yellow",
+    color: "bg-brand-gray",
     description:
       "Assuming a cause-and-effect relationship between two events without proper evidence, or identifying the wrong cause for an observed effect.",
     example:

@@ -1,73 +1,75 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-background: #FFF8E7;
+  --color-background: #F5F5F5;
   --color-foreground: #1a1a1a;
-  --color-brutal-yellow: #FFE156;
-  --color-brutal-pink: #FF6B9D;
-  --color-brutal-blue: #4ECDC4;
-  --color-brutal-purple: #A855F7;
-  --color-brutal-green: #95E86E;
-  --color-brutal-orange: #FF8A5C;
-  --color-brutal-red: #FF4757;
-  --color-brutal-cyan: #00D2FF;
-  --color-brutal-black: #1a1a1a;
-  --color-brutal-white: #FFF8E7;
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-brand-blue: #004165;
+  --color-brand-maroon: #772432;
+  --color-brand-gray: #A9B2B1;
+  --color-brand-yellow: #F2DF74;
+  --color-brand-blue-light: #E0EDF4;
+  --color-brand-maroon-light: #F0DDE0;
+  --color-brand-gray-light: #E8ECEB;
+  --color-brand-yellow-light: #FBF6D9;
+  --font-heading: var(--font-montserrat);
+  --font-body: var(--font-source-sans);
 }
 
 body {
   background: var(--color-background);
   color: var(--color-foreground);
-  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  font-family: var(--font-body), Arial, Segoe UI, sans-serif;
   overflow-x: hidden;
 }
 
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading), var(--font-body), Arial, sans-serif;
+}
+
 .brutal-shadow {
-  box-shadow: 4px 4px 0px #1a1a1a;
+  box-shadow: 4px 4px 0px #004165;
 }
 
 .brutal-shadow-lg {
-  box-shadow: 6px 6px 0px #1a1a1a;
+  box-shadow: 6px 6px 0px #004165;
 }
 
 .brutal-shadow-xl {
-  box-shadow: 8px 8px 0px #1a1a1a;
+  box-shadow: 8px 8px 0px #004165;
 }
 
 .brutal-border {
-  border: 3px solid #1a1a1a;
+  border: 3px solid #004165;
 }
 
 .brutal-border-thick {
-  border: 4px solid #1a1a1a;
+  border: 4px solid #004165;
 }
 
 .brutal-button {
-  border: 3px solid #1a1a1a;
-  box-shadow: 4px 4px 0px #1a1a1a;
+  border: 3px solid #004165;
+  box-shadow: 4px 4px 0px #004165;
   transition: all 0.1s ease;
 }
 
 .brutal-button:hover {
-  box-shadow: 2px 2px 0px #1a1a1a;
+  box-shadow: 2px 2px 0px #004165;
   transform: translate(2px, 2px);
 }
 
 .brutal-button:active {
-  box-shadow: 0px 0px 0px #1a1a1a;
+  box-shadow: 0px 0px 0px #004165;
   transform: translate(4px, 4px);
 }
 
 .brutal-card {
-  border: 3px solid #1a1a1a;
-  box-shadow: 6px 6px 0px #1a1a1a;
+  border: 3px solid #004165;
+  box-shadow: 6px 6px 0px #004165;
   transition: all 0.2s ease;
 }
 
 .brutal-card:hover {
-  box-shadow: 10px 10px 0px #1a1a1a;
+  box-shadow: 10px 10px 0px #004165;
   transform: translate(-2px, -2px);
 }
 
@@ -90,11 +92,6 @@ body {
 @keyframes scaleIn {
   from { opacity: 0; transform: scale(0.8); }
   to { opacity: 1; transform: scale(1); }
-}
-
-@keyframes typewriter {
-  from { width: 0; }
-  to { width: 100%; }
 }
 
 .animate-float {

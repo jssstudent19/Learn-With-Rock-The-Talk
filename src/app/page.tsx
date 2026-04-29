@@ -4,14 +4,14 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 
 const floatingShapes = [
-  { color: "bg-brutal-pink", size: "w-16 h-16", x: "10%", y: "20%", delay: 0, rotate: 12 },
-  { color: "bg-brutal-yellow", size: "w-20 h-20", x: "80%", y: "15%", delay: 0.3, rotate: -8 },
-  { color: "bg-brutal-blue", size: "w-12 h-12", x: "70%", y: "60%", delay: 0.6, rotate: 20 },
-  { color: "bg-brutal-green", size: "w-14 h-14", x: "15%", y: "70%", delay: 0.9, rotate: -15 },
-  { color: "bg-brutal-purple", size: "w-16 h-16", x: "50%", y: "80%", delay: 1.2, rotate: 45 },
-  { color: "bg-brutal-orange", size: "w-10 h-10", x: "90%", y: "40%", delay: 1.5, rotate: 30 },
-  { color: "bg-brutal-cyan", size: "w-14 h-14", x: "30%", y: "45%", delay: 1.8, rotate: -25 },
-  { color: "bg-brutal-red", size: "w-12 h-12", x: "60%", y: "25%", delay: 2.1, rotate: 60 },
+  { color: "bg-brand-maroon", size: "w-16 h-16", x: "10%", y: "20%", delay: 0, rotate: 12 },
+  { color: "bg-brand-yellow", size: "w-20 h-20", x: "80%", y: "15%", delay: 0.3, rotate: -8 },
+  { color: "bg-brand-blue", size: "w-12 h-12", x: "70%", y: "60%", delay: 0.6, rotate: 20 },
+  { color: "bg-brand-gray", size: "w-14 h-14", x: "15%", y: "70%", delay: 0.9, rotate: -15 },
+  { color: "bg-brand-maroon-light", size: "w-16 h-16", x: "50%", y: "80%", delay: 1.2, rotate: 45 },
+  { color: "bg-brand-blue-light", size: "w-10 h-10", x: "90%", y: "40%", delay: 1.5, rotate: 30 },
+  { color: "bg-brand-gray-light", size: "w-14 h-14", x: "30%", y: "45%", delay: 1.8, rotate: -25 },
+  { color: "bg-brand-yellow-light", size: "w-12 h-12", x: "60%", y: "25%", delay: 2.1, rotate: 60 },
 ];
 
 export default function Home() {
@@ -39,18 +39,19 @@ export default function Home() {
 
       <div className="relative z-10 flex flex-col items-center justify-center min-h-screen px-4">
         <motion.div
-          className="brutal-border-thick bg-brutal-yellow px-8 py-4 mb-6"
+          className="brutal-border-thick bg-brand-yellow px-8 py-4 mb-6"
           initial={{ opacity: 0, y: -60 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ type: "spring", stiffness: 100, damping: 12, delay: 0.2 }}
         >
-          <p className="text-lg md:text-xl font-bold font-mono tracking-wider">
+          <p className="text-lg md:text-xl font-bold tracking-wider" style={{ fontFamily: "var(--font-heading)" }}>
             CriticalThinking101
           </p>
         </motion.div>
 
         <motion.h1
           className="text-5xl md:text-7xl lg:text-8xl font-black text-center leading-none mb-4"
+          style={{ fontFamily: "var(--font-heading)" }}
           initial={{ opacity: 0, scale: 0.5 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ type: "spring", stiffness: 70, damping: 10, delay: 0.5 }}
@@ -70,7 +71,7 @@ export default function Home() {
                 }}
               >
                 {word === "Rock the Talk" ? (
-                  <span className="bg-brutal-pink text-brutal-black px-3 py-1 brutal-border inline-block">
+                  <span className="bg-brand-maroon text-white px-3 py-1 brutal-border inline-block">
                     {word}
                   </span>
                 ) : (
@@ -83,14 +84,14 @@ export default function Home() {
         </motion.h1>
 
         <motion.p
-          className="text-lg md:text-2xl text-center max-w-2xl mb-10 font-mono"
+          className="text-lg md:text-2xl text-center max-w-2xl mb-10"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.4, duration: 0.6 }}
         >
           Master the art of spotting logical fallacies. Think sharper. Argue
           smarter.{" "}
-          <span className="bg-brutal-green px-2 brutal-border inline-block">
+          <span className="bg-brand-yellow px-2 brutal-border inline-block font-semibold">
             No more being fooled.
           </span>
         </motion.p>
@@ -103,7 +104,8 @@ export default function Home() {
         >
           <Link href="/fallacies">
             <motion.button
-              className="brutal-button bg-brutal-blue text-brutal-black px-8 py-4 text-lg md:text-xl font-black uppercase tracking-wide"
+              className="brutal-button bg-brand-blue text-white px-8 py-4 text-lg md:text-xl font-black uppercase tracking-wide"
+              style={{ fontFamily: "var(--font-heading)" }}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
@@ -112,7 +114,8 @@ export default function Home() {
           </Link>
           <Link href="/quiz">
             <motion.button
-              className="brutal-button bg-brutal-pink text-brutal-black px-8 py-4 text-lg md:text-xl font-black uppercase tracking-wide"
+              className="brutal-button bg-brand-maroon text-white px-8 py-4 text-lg md:text-xl font-black uppercase tracking-wide"
+              style={{ fontFamily: "var(--font-heading)" }}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >

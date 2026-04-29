@@ -24,11 +24,12 @@ const cardVariants = {
 
 export default function FallaciesPage() {
   return (
-    <main className="min-h-screen bg-brutal-white">
-      <nav className="brutal-border-thick bg-brutal-yellow p-3 md:p-4 flex flex-col sm:flex-row items-center justify-between gap-2 sticky top-0 z-50">
+    <main className="min-h-screen bg-background">
+      <nav className="brutal-border-thick bg-brand-yellow p-3 md:p-4 flex flex-col sm:flex-row items-center justify-between gap-2 sticky top-0 z-50">
         <Link href="/">
           <motion.span
             className="font-black text-base md:text-xl tracking-tight"
+            style={{ fontFamily: "var(--font-heading)" }}
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
@@ -37,12 +38,12 @@ export default function FallaciesPage() {
         </Link>
         <div className="flex gap-2 md:gap-3">
           <Link href="/fallacies">
-            <span className="brutal-button bg-white px-3 py-1.5 md:px-4 md:py-2 font-bold text-xs md:text-sm font-mono inline-block">
+            <span className="brutal-button bg-white px-3 py-1.5 md:px-4 md:py-2 font-bold text-xs md:text-sm inline-block">
               Fallacies
             </span>
           </Link>
           <Link href="/quiz">
-            <span className="brutal-button bg-brutal-pink px-3 py-1.5 md:px-4 md:py-2 font-bold text-xs md:text-sm font-mono inline-block">
+            <span className="brutal-button bg-brand-maroon text-white px-3 py-1.5 md:px-4 md:py-2 font-bold text-xs md:text-sm inline-block">
               Quiz
             </span>
           </Link>
@@ -56,13 +57,13 @@ export default function FallaciesPage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          <h1 className="text-4xl md:text-6xl font-black mb-4">
+          <h1 className="text-4xl md:text-6xl font-black mb-4" style={{ fontFamily: "var(--font-heading)" }}>
             Logical{" "}
-            <span className="bg-brutal-pink px-3 brutal-border inline-block">
+            <span className="bg-brand-maroon text-white px-3 brutal-border inline-block">
               Fallacies
             </span>
           </h1>
-          <p className="text-lg md:text-xl font-mono max-w-2xl mx-auto">
+          <p className="text-lg md:text-xl max-w-2xl mx-auto">
             Learn to spot the tricks that break good reasoning. Click any card
             to dive deeper.
           </p>
@@ -84,33 +85,33 @@ export default function FallaciesPage() {
                 >
                   <div className="flex items-start gap-4 mb-4">
                     <div
-                      className={`${fallacy.color} brutal-border w-14 h-14 flex items-center justify-center font-black text-lg shrink-0`}
+                      className={`${fallacy.color} brutal-border w-14 h-14 flex items-center justify-center font-black text-lg shrink-0 text-white`}
                     >
                       {fallacy.shortName}
                     </div>
                     <div>
-                      <h2 className="text-xl font-black leading-tight">
+                      <h2 className="text-xl font-black leading-tight" style={{ fontFamily: "var(--font-heading)" }}>
                         {fallacy.name}
                       </h2>
-                      <span className="text-xs font-mono bg-brutal-white brutal-border px-2 py-0.5 inline-block mt-1">
+                      <span className="text-xs bg-brand-gray-light brutal-border px-2 py-0.5 inline-block mt-1">
                         {fallacy.category}
                       </span>
                     </div>
                   </div>
-                  <p className="font-mono text-sm leading-relaxed mb-4">
+                  <p className="text-sm leading-relaxed mb-4">
                     {fallacy.description.length > 140
                       ? fallacy.description.slice(0, 140) + "..."
                       : fallacy.description}
                   </p>
-                  <div className="bg-brutal-yellow brutal-border p-3">
-                    <p className="text-xs font-mono italic">
+                  <div className="bg-brand-yellow-light brutal-border p-3">
+                    <p className="text-xs italic">
                       {fallacy.example.length > 100
                         ? fallacy.example.slice(0, 100) + "..."
                         : fallacy.example}
                     </p>
                   </div>
                   <motion.div
-                    className="absolute bottom-3 right-3 text-xs font-mono font-bold"
+                    className="absolute bottom-3 right-3 text-xs font-bold text-brand-blue"
                     animate={{ x: [0, 4, 0] }}
                     transition={{
                       duration: 1.5,
@@ -134,7 +135,8 @@ export default function FallaciesPage() {
         >
           <Link href="/quiz">
             <motion.button
-              className="brutal-button bg-brutal-pink text-brutal-black px-10 py-5 text-xl font-black uppercase tracking-wide"
+              className="brutal-button bg-brand-maroon text-white px-10 py-5 text-xl font-black uppercase tracking-wide"
+              style={{ fontFamily: "var(--font-heading)" }}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
