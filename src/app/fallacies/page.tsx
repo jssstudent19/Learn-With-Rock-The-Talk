@@ -25,24 +25,24 @@ const cardVariants = {
 export default function FallaciesPage() {
   return (
     <main className="min-h-screen bg-brutal-white">
-      <nav className="brutal-border-thick bg-brutal-yellow p-4 flex items-center justify-between sticky top-0 z-50">
+      <nav className="brutal-border-thick bg-brutal-yellow p-3 md:p-4 flex flex-col sm:flex-row items-center justify-between gap-2 sticky top-0 z-50">
         <Link href="/">
           <motion.span
-            className="font-black text-lg md:text-xl tracking-tight"
+            className="font-black text-base md:text-xl tracking-tight"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
             CriticalThinking101
           </motion.span>
         </Link>
-        <div className="flex gap-3">
+        <div className="flex gap-2 md:gap-3">
           <Link href="/fallacies">
-            <span className="brutal-button bg-white px-4 py-2 font-bold text-sm font-mono inline-block">
+            <span className="brutal-button bg-white px-3 py-1.5 md:px-4 md:py-2 font-bold text-xs md:text-sm font-mono inline-block">
               Fallacies
             </span>
           </Link>
           <Link href="/quiz">
-            <span className="brutal-button bg-brutal-pink px-4 py-2 font-bold text-sm font-mono inline-block">
+            <span className="brutal-button bg-brutal-pink px-3 py-1.5 md:px-4 md:py-2 font-bold text-xs md:text-sm font-mono inline-block">
               Quiz
             </span>
           </Link>
