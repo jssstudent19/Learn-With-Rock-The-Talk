@@ -104,7 +104,7 @@ export default function Home() {
         >
           <Link href="/fallacies">
             <motion.button
-              className="brutal-button bg-brand-blue text-white px-8 py-4 text-lg md:text-xl font-black uppercase tracking-wide"
+              className="brutal-button bg-brand-maroon text-white px-8 py-4 text-lg md:text-xl font-black uppercase tracking-wide"
               style={{ fontFamily: "var(--font-heading)" }}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
